@@ -357,6 +357,7 @@ contract StakingV01 is
         address user = msg.sender;
         StakeInfo storage info = _info[stakeId];
 
+        _updateRewards(info);
         _claimRewards(user, info);
     }
 
